@@ -1,0 +1,9 @@
+{
+  "name": "Farmvilla Agent",
+  "description": "A real-time multimodal AI agent for the agriculture community using the Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
